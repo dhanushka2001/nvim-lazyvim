@@ -16,8 +16,7 @@ return {
     "mason-org/mason.nvim",
     opts = function(_, opts)
       opts.ensure_installed = opts.ensure_installed or {}
-      -- Use "glslls" here so Mason can successfully find and download it
-      vim.list_extend(opts.ensure_installed, { "glslls" })
+      vim.list_extend(opts.ensure_installed, { "glsl_analyzer" })
     end,
   },
 }
